@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación · 24 Años Nazel Alexander</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="particles"></canvas>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-glow glow-1"></div>
+        <div class="hero-glow glow-2"></div>
+        <div class="hero-glow glow-3"></div>
+
+        <div class="hero-content">
+            <div class="badge-wrap" data-anim="fadeUp" data-delay="0">
+                <span class="badge">✦ INVITACIÓN EXCLUSIVA ✦</span>
+            </div>
+            <p class="pre-title" data-anim="fadeUp" data-delay="100">Una noche especial para celebrar</p>
+            <h1 data-anim="fadeUp" data-delay="200">
+                <span class="name-1">Nazel Alexander</span>
+                <span class="name-2">Felipez de Vaca</span>
+            </h1>
+            <div class="age-block" data-anim="fadeUp" data-delay="350">
+                <span class="age-num">24</span>
+                <span class="age-label">Años</span>
+            </div>
+            <p class="fecha" data-anim="fadeUp" data-delay="450">
+                <span class="fecha-dot">◆</span>
+                Sábado 13 de Junio · 20:00 hrs
+                <span class="fecha-dot">◆</span>
+            </p>
+            <a href="#countdown-section" class="btn-hero" data-anim="fadeUp" data-delay="550">
+                <span>Ver Invitación</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </a>
+        </div>
+
+        <!-- Botella de champán flotante derecha -->
+        <div class="hero-deco deco-suit" data-anim="floatIn" data-delay="700">
+            <svg viewBox="0 0 80 200" xmlns="http://www.w3.org/2000/svg">
+                <!-- Cápsula / corcho -->
+                <rect x="32" y="8" width="16" height="10" rx="3" fill="#d4af37" opacity="0.9"/>
+                <!-- Alambre corcho -->
+                <path d="M32 12 Q25 10 26 18 Q27 22 32 20" stroke="#d4af37" stroke-width="1" fill="none" opacity="0.6"/>
+                <path d="M48 12 Q55 10 54 18 Q53 22 48 20" stroke="#d4af37" stroke-width="1" fill="none" opacity="0.6"/>
+                <ellipse cx="40" cy="20" rx="8" ry="3" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.5"/>
+                <!-- Cuello botella -->
+                <path d="M34 18 L30 42 L26 52 L26 170 Q26 178 40 178 Q54 178 54 170 L54 52 L50 42 L46 18 Z"
+                      fill="rgba(212,175,55,0.07)" stroke="#d4af37" stroke-width="1.6"/>
+                <!-- Hombro botella -->
+                <path d="M26 52 Q18 60 18 75 L18 170 Q18 182 40 182 Q62 182 62 170 L62 75 Q62 60 54 52 Z"
+                      fill="rgba(212,175,55,0.06)" stroke="#d4af37" stroke-width="1.6"/>
+                <!-- Etiqueta -->
+                <rect x="22" y="95" width="36" height="52" rx="5"
+                      fill="rgba(212,175,55,0.12)" stroke="#d4af37" stroke-width="1.2"/>
+                <!-- Texto etiqueta -->
+                <line x1="27" y1="108" x2="53" y2="108" stroke="#d4af37" stroke-width="0.8" opacity="0.5"/>
+                <line x1="29" y1="115" x2="51" y2="115" stroke="#d4af37" stroke-width="0.8" opacity="0.4"/>
+                <line x1="31" y1="122" x2="49" y2="122" stroke="#d4af37" stroke-width="0.8" opacity="0.3"/>
+                <text x="40" y="105" text-anchor="middle" font-size="6" fill="#d4af37" opacity="0.7" font-family="serif">★</text>
+                <text x="40" y="138" text-anchor="middle" font-size="5" fill="#d4af37" opacity="0.5" font-family="serif">1926</text>
+                <!-- Reflejo botella -->
+                <path d="M31 55 Q29 100 30 165" stroke="rgba(255,255,255,0.12)" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <!-- Burbujas -->
+                <circle cx="38" cy="160" r="2"   fill="#d4af37" opacity="0.3"/>
+                <circle cx="43" cy="145" r="1.5" fill="#d4af37" opacity="0.25"/>
+                <circle cx="37" cy="130" r="1.2" fill="#d4af37" opacity="0.2"/>
+                <circle cx="42" cy="118" r="1"   fill="#d4af37" opacity="0.2"/>
+                <!-- Estrellas -->
+                <text x="4"  y="50"  font-size="9" fill="#d4af37" opacity="0.45">✦</text>
+                <text x="62" y="80"  font-size="7" fill="#d4af37" opacity="0.35">✦</text>
+                <text x="2"  y="130" font-size="6" fill="#d4af37" opacity="0.3">✦</text>
+            </svg>
+        </div>
+
+        <!-- Regalo flotante izquierda -->
+        <div class="hero-deco deco-gift" data-anim="floatIn" data-delay="850">
+            <svg viewBox="0 0 100 110" xmlns="http://www.w3.org/2000/svg">
+                <!-- Caja -->
+                <rect x="10" y="45" width="80" height="60" rx="6" fill="#1a0a2e" stroke="#d4af37" stroke-width="1.5"/>
+                <!-- Tapa -->
+                <rect x="8" y="35" width="84" height="16" rx="4" fill="#2a0a3e" stroke="#d4af37" stroke-width="1.5"/>
+                <!-- Cinta vertical -->
+                <rect x="46" y="35" width="8" height="70" fill="#d4af37" opacity="0.8"/>
+                <!-- Cinta horizontal en tapa -->
+                <rect x="8" y="39" width="84" height="8" fill="#d4af37" opacity="0.8"/>
+                <!-- Moño - lazos -->
+                <path d="M50 35 Q35 20 28 28 Q22 35 38 38 Z" fill="#d4af37"/>
+                <path d="M50 35 Q65 20 72 28 Q78 35 62 38 Z" fill="#d4af37"/>
+                <path d="M50 35 Q35 15 32 22 Q30 28 42 35 Z" fill="#f0d060" opacity="0.7"/>
+                <path d="M50 35 Q65 15 68 22 Q70 28 58 35 Z" fill="#f0d060" opacity="0.7"/>
+                <!-- Centro moño -->
+                <circle cx="50" cy="35" r="5" fill="#f0d060"/>
+                <!-- Estrellas en la caja -->
+                <text x="25" y="75" font-size="12" fill="#d4af37" opacity="0.4">✦</text>
+                <text x="65" y="90" font-size="10" fill="#d4af37" opacity="0.3">✦</text>
+                <text x="18" y="95" font-size="8" fill="#d4af37" opacity="0.3">✦</text>
+            </svg>
+        </div>
+
+        <div class="scroll-line"></div>
+    </section>
+
+    <!-- CONTADOR -->
+    <section id="countdown-section" class="countdown-section">
+        <p class="section-eyebrow">El evento se acerca</p>
+        <h2>Faltan</h2>
+        <div class="countdown">
+            <div class="box"><span id="days">00</span><p>Días</p></div>
+            <div class="box"><span id="hours">00</span><p>Horas</p></div>
+            <div class="box"><span id="minutes">00</span><p>Minutos</p></div>
+            <div class="box"><span id="seconds">00</span><p>Segundos</p></div>
+        </div>
+    </section>
+
+    <!-- MENSAJE -->
+    <section class="message">
+        <div class="glass-card">
+            <div class="card-glow"></div>
+            <div class="quote-mark">"</div>
+            <h2>¡Celebremos Juntos!</h2>
+            <p>
+                Estoy por cumplir 24 años y me gustaría compartir esta noche especial con personas que realmente aprecio.
+                Tu presencia hará que esta celebración sea mucho más memorable. Habrá buena música, risas, anécdotas, comida y momentos que seguramente recordaremos por mucho tiempo.
+                Lo único que te pido es que vengas con ganas de pasarla bien... aunque si llegas con "traje" 🍾, tampoco me voy a quejar. 😉
+                Nos vemos para celebrar juntos y brindar por un nuevo año de vida.
+            </p>
+            <div class="divider-gold"></div>
+            <p class="firma">— Nazel Alexander</p>
+        </div>
+    </section>
+
+    <!-- INFO -->
+    <section class="info">
+        <p class="section-eyebrow">Todos los detalles</p>
+        <h2>Información del Evento</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="info-icon-wrap icon-purple">📅</div>
+                <h3>Fecha</h3>
+                <p>Sábado</p>
+                <p class="info-highlight">13 de Junio, 2026</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon-wrap icon-blue">🕗</div>
+                <h3>Hora</h3>
+                <p>A partir de las</p>
+                <p class="info-highlight">20:00 hrs</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon-wrap icon-gold">🎂</div>
+                <h3>Evento</h3>
+                <p>Celebración de</p>
+                <p class="info-highlight">Cumpleaños #24</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- UBICACIÓN -->
+    <section class="location">
+        <p class="section-eyebrow">¿Dónde nos vemos?</p>
+        <h2>Ubicación</h2>
+        <p>Pulsa el botón para abrir la ubicación en Google Maps.</p>
+        <a href="https://maps.app.goo.gl/nsH7pRcGNNjtzDLg6" target="_blank" class="btn-map">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Abrir Google Maps
+        </a>
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp">
+        <p class="section-eyebrow">Cuéntame</p>
+        <h2>¿Podrás Asistir?</h2>
+        <p class="rsvp-sub">Tu respuesta nos ayuda a preparar todo para esa noche especial.</p>
+        <div class="rsvp-cards">
+
+            <button class="rsvp-card rsvp-yes" id="confirmar">
+                <div class="rsvp-emoji">🥳</div>
+                <span class="rsvp-label">¡Allí Estaré!</span>
+                <span class="rsvp-hint">Confirmar vía WhatsApp</span>
+                <div class="rsvp-shimmer"></div>
+            </button>
+
+            <button class="rsvp-card rsvp-no" id="rechazar">
+                <div class="rsvp-emoji">😔</div>
+                <span class="rsvp-label">No Podré Ir</span>
+                <span class="rsvp-hint">Enviar disculpa vía WhatsApp</span>
+                <div class="rsvp-shimmer"></div>
+            </button>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-stars">
+            <span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span>
+        </div>
+        <p class="footer-emoji">🎉</p>
+        <h3>Te Espero</h3>
+        <p>Nazel Alexander Felipez de Vaca</p>
+        <div class="footer-line"></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
